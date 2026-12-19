@@ -1,4 +1,6 @@
-## Hi there 👋
+Howdy,
+
+I'm just here to try and keep my favorite software and hardware alive. 
 
 <!--
 **cloudphrenia/cloudphrenia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
